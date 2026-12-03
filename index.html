@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Tutorial</title>
+    <style>
+        body{
+            background-color:rgb(64, 75, 240);
+        }
+
+        h1{
+            color: rgb(7, 185, 240);
+            text-align: center;
+            font-size: 50px;
+            font-family:'Segoe UI';
+        }
+        p{
+            color: rgb(7, 185, 240);
+            text-align: left;
+            font-size: 30px;
+            font-family:'Segoe UI';
+            font-weight: bold;
+        }
+        .firstIntro{
+            color: rgb(7, 185, 240);
+            text-align: center;
+            font-size: 30px;
+            font-family:'Segoe UI';
+        }
+        .secondIntro{
+            color: rgb(7, 185, 240);
+            text-align: center;
+            font-size: 30px;
+            font-family:'Segoe UI';
+        }
+        .firstCmd{
+            color: rgb(0, 0, 0);
+            text-align: center;
+            font-size: 30px;
+            font-family:'Segoe UI';
+            background-color: rgb(124, 229, 255);
+            border-radius: 18px;
+            font-weight:bold;
+        }
+    </style>
+</head>
+<body>
+    <h1> This is sample docker tutorial </h1>
+    <p> This is design to check/validate and do things. </p>
+    <span class="firstIntro"> 1.First we did create a docker image using this command  </span> 
+    <br><br>
+    <span class="firstCmd">docker build -t myapp . </span>
+    <br><br>
+    <span class="secondIntro"> 2.then we can run the docker container using this command  </span> 
+     <br><br>
+    <span class="firstCmd"> docker run -d -p 8080:80 myapp  </span>
+</body>
+
+
+</html>
